@@ -1,0 +1,1386 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b0c0e;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*header*/
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #1a1d24;
+}
+
+.logo {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 50px;
+}
+
+.imagem-logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.logo strong {
+  color: #ff1a24;
+}
+
+.navegacao {
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navegacao a {
+  display: inline-flex;
+  align-items: center;
+  color: #a0a5b1;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+
+.navegacao a:hover {
+  color: #ff1a24;
+}
+
+.botao-secundario {
+  background-color: transparent;
+  border: 1px solid #ff1a24;
+  color: #ffffff;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+
+
+/*banner do site*/
+.banner-site {
+  padding: 60px 0 30px 0;
+}
+
+.subtitulo-vermelho {
+  color: #ff1a24;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.titulo {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.descricao {
+  color: #949ba8;
+  max-width: 600px;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+.botoes-visita {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.botao-estoque {
+  background-color: #ff1a24;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.botao-contato {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #333742;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.container-imagem-banner {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.imagem-carro-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/*estatísticas dos carros*/
+.barra-estatisticas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #121418;
+  padding: 25px;
+  border-radius: 6px;
+  border: 1px solid #1f232d;
+  gap: 20px;
+}
+
+.item-estatistica {
+  display: flex;
+  flex-direction: column;
+}
+
+.rotulo-estatistica {
+  color: #6e7582;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.valor-estatistica {
+  font-size: 0.9rem;
+  color: #b0b6c2;
+  margin-top: 4px;
+}
+
+.banner-estatistica {
+  color: #ff1a24;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+
+
+/*modelos dos carros destaques*/
+.secao-modelos {
+  padding: 80px 0 40px 0;
+}
+
+.cabecalho-secao {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.titulo-secao {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.descricao-secao {
+  color: #838a97;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.estado-catalogo {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 40px 20px;
+  text-align: center;
+  color: #a0a5b1;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.estado-erro {
+  border-color: #ff1a24;
+  color: #ff1a24;
+  font-weight: 600;
+}
+
+.grade-modelos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+
+
+/*cartão modelo*/
+.cartao-modelo {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cartao-modelo:focus-visible {
+  outline: 2px solid #ff1a24;
+  outline-offset: 2px;
+}
+
+.contorno-imagem-cartao {
+  position: relative;
+  height: 200px;
+}
+
+.tag-cartao {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #ffffff;
+  padding: 4px 10px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  border-radius: 3px;
+  border: 1px solid #333;
+}
+
+.imagem-cartao {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.conteudo-cartao {
+  padding: 20px;
+}
+
+.titulo-cartao {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.subtitulo-cartao {
+  color: #6e7582;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.preco-cartao {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.especificacoes-cartao {
+  display: flex;
+  justify-content: space-between;
+  background-color: #0b0c0e;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.item-especificacao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.valor-especificacao {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ff1a24;
+}
+
+.rotulo-especificacao {
+  font-size: 0.6rem;
+  color: #6e7582;
+}
+
+.descricao-cartao {
+  color: #8e95a3;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+  min-height: 40px;
+}
+
+.botao-cartao {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #2d323e;
+  color: #ffffff;
+  padding: 10px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botao-cartao:hover {
+  border-color: #ff1a24;
+  color: #ff1a24;
+}
+
+
+
+/*aba de contato*/
+.secao-contato {
+  padding: 60px 0 80px 0;
+}
+
+.container-contato {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 40px;
+}
+
+.titulo-contato {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.subtitulo-formulario {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.descricao-formulario {
+  color: #808794;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.grupo-campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.grupo-campo label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #6e7582;
+  margin-bottom: 5px;
+}
+
+.grupo-campo input,
+.grupo-campo select {
+  background-color: #0b0c0e;
+  border: 1px solid #232732;
+  padding: 12px;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.botao-solicitacao {
+  width: 100%;
+  margin-top: 10px;
+  background-color: #ff1a24;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+/*informações da loja*/
+.caixa-informacoes {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.bloco-informacao h4 {
+  font-size: 0.75rem;
+  color: #ff1a24;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.bloco-informacao p {
+  color: #b0b6c2;
+  font-size: 0.85rem;
+}
+
+.sub-endereco {
+  color: #6e7582 !important;
+  font-size: 0.75rem !important;
+}
+
+.texto-destaque-vermelho {
+  color: #ff1a24;
+  font-size: 0.75rem;
+}
+
+.grade-selos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.cartao-selo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #0b0c0e;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #1a1d24;
+}
+
+.icone-selo {
+  font-size: 1.2rem;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartao-selo strong {
+  font-size: 0.75rem;
+  display: block;
+}
+
+.cartao-selo p {
+  font-size: 0.7rem;
+  color: #6e7582;
+}
+
+/*rodapé*/
+.rodape {
+  border-top: 1px solid #1a1d24;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.conteudo-rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.copia-rodape {
+  color: #6e7582;
+  font-size: 0.8rem;
+}
+
+.creditos-rodape {
+  color: #ff1a24;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/*busca e filtros de veículos*/
+.barra-filtros {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.filtros-topo {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 20px;
+}
+
+.grupo-busca,
+.grupo-ordenacao {
+  display: flex;
+  flex-direction: column;
+}
+
+.rotulo-filtro {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #6e7582;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.input-busca,
+.select-ordenacao {
+  background-color: #0b0c0e;
+  border: 1px solid #232732;
+  padding: 12px 14px;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  transition: border-color 0.2s;
+}
+
+.input-busca::placeholder {
+  color: #6e7582;
+}
+
+.input-busca:focus,
+.select-ordenacao:focus {
+  outline: none;
+  border-color: #ff1a24;
+}
+
+.filtros-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botao-categoria {
+  background-color: #0b0c0e;
+  color: #a0a5b1;
+  border: 1px solid #232732;
+  padding: 8px 16px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.botao-categoria:hover {
+  border-color: #ff1a24;
+  color: #ffffff;
+}
+
+.botao-categoria.ativo {
+  background-color: #ff1a24;
+  border-color: #ff1a24;
+  color: #ffffff;
+}
+
+.contagem-resultados {
+  color: #838a97;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+.contagem-resultados strong {
+  color: #ffffff;
+}
+
+.estado-vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.botao-limpar-filtros {
+  background-color: #ff1a24;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.botao-limpar-filtros:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .filtros-topo {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*interatividade do card no catálogo*/
+.cartao-modelo {
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.cartao-modelo:hover {
+  border-color: #ff1a24;
+  transform: translateY(-3px);
+}
+
+/*tela de detalhes e configurador*/
+.secao-detalhes {
+  padding: 40px 0 60px 0;
+}
+
+.botao-voltar {
+  background-color: #121418;
+  color: #ffffff;
+  border: 1px solid #232732;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  margin-bottom: 28px;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.botao-voltar:hover {
+  border-color: #ff1a24;
+  color: #ff1a24;
+}
+
+.grade-detalhes {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.coluna-apresentacao {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.moldura-imagem-detalhe {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #1f232d;
+  background-color: #121418;
+}
+
+.imagem-detalhe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cabecalho-detalhe {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.marca-detalhe {
+  display: inline-block;
+  color: #ff1a24;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.titulo-detalhe {
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.subtitulo-detalhe {
+  color: #6e7582;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.descricao-detalhe {
+  color: #a0a5b1;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.ficha-tecnica {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.titulo-bloco-detalhe {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.grade-ficha-tecnica {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.item-ficha {
+  background-color: #0b0c0e;
+  border: 1px solid #1a1d24;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rotulo-ficha {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #6e7582;
+}
+
+.valor-ficha {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #ff1a24;
+}
+
+/*painel configurador interativo*/
+.painel-configurador {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 8px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titulo-configurador {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-top: -16px;
+}
+
+.bloco-configurador {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cabecalho-configuracao {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rotulo-configuracao {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #6e7582;
+}
+
+.selecao-atual {
+  font-size: 0.85rem;
+  color: #d0d5df;
+}
+
+.selecao-atual strong {
+  color: #ff1a24;
+}
+
+.lista-cores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.item-cor {
+  background-color: #0b0c0e;
+  border: 1px solid #232732;
+  border-radius: 6px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.item-cor:hover {
+  border-color: #ff1a24;
+}
+
+.item-cor.ativo {
+  border-color: #ff1a24;
+  background-color: rgba(255, 26, 36, 0.08);
+}
+
+.amostra-cor {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #3a404f;
+  display: block;
+}
+
+.item-cor.ativo .amostra-cor {
+  border-color: #ff1a24;
+  box-shadow: 0 0 0 2px rgba(255, 26, 36, 0.35);
+}
+
+.nome-cor {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.preco-cor {
+  font-size: 0.7rem;
+  color: #838a97;
+}
+
+.lista-opcionais {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item-opcional {
+  background-color: #0b0c0e;
+  border: 1px solid #232732;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.item-opcional:hover {
+  border-color: #ff1a24;
+}
+
+.item-opcional.ativo {
+  border-color: #ff1a24;
+  background-color: rgba(255, 26, 36, 0.08);
+}
+
+.topo-opcional {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-opcional-grupo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-opcional {
+  width: 16px;
+  height: 16px;
+  accent-color: #ff1a24;
+  cursor: pointer;
+}
+
+.nome-opcional {
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+.preco-opcional {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ff1a24;
+  white-space: nowrap;
+}
+
+.descricao-opcional {
+  font-size: 0.75rem;
+  color: #838a97;
+  padding-left: 26px;
+}
+
+.resumo-configuracao {
+  background-color: #0b0c0e;
+  border: 1px solid #1f232d;
+  border-radius: 6px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.linha-resumo {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: #a0a5b1;
+}
+
+.linha-total {
+  border-top: 1px solid #1f232d;
+  padding-top: 12px;
+  margin-top: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.linha-total span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #838a97;
+}
+
+.valor-total-configurado {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.botao-proposta {
+  width: 100%;
+  background-color: #ff1a24;
+  color: #ffffff;
+  border: none;
+  padding: 14px 20px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.botao-proposta:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 960px) {
+  .grade-detalhes {
+    grid-template-columns: 1fr;
+  }
+
+  .moldura-imagem-detalhe {
+    height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grade-ficha-tecnica,
+  .lista-cores {
+    grid-template-columns: 1fr;
+  }
+
+  .topo-opcional {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/*formulário de contato dinâmico e confirmação*/
+.grupo-campo input:focus,
+.grupo-campo select:focus,
+.grupo-campo textarea:focus {
+  outline: none;
+  border-color: #ff1a24;
+}
+
+.textarea-contato {
+  background-color: #0b0c0e;
+  border: 1px solid #232732;
+  padding: 12px;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 110px;
+}
+
+.textarea-contato::placeholder {
+  color: #6e7582;
+}
+
+.alerta-erro-formulario {
+  background-color: rgba(255, 26, 36, 0.12);
+  border: 1px solid #ff1a24;
+  color: #ff6b72;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.caixa-confirmacao {
+  background-color: #0b0c0e;
+  border: 1px solid #1f232d;
+  border-left: 3px solid #ff1a24;
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.selo-confirmacao {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: rgba(255, 26, 36, 0.15);
+  color: #ff1a24;
+  border: 1px solid #ff1a24;
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.titulo-confirmacao {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.texto-confirmacao {
+  font-size: 0.85rem;
+  color: #a0a5b1;
+  line-height: 1.6;
+}
+
+.texto-confirmacao strong {
+  color: #ffffff;
+}
+
+.resumo-confirmacao {
+  background-color: #121418;
+  border: 1px solid #1f232d;
+  border-radius: 4px;
+  padding: 14px;
+}
+
+.rotulo-resumo-confirmacao {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ff1a24;
+  margin-bottom: 8px;
+}
+
+.conteudo-resumo-confirmacao {
+  font-family: inherit;
+  font-size: 0.8rem;
+  color: #d0d5df;
+  white-space: pre-wrap;
+  line-height: 1.55;
+}
+
+/*alinhamento do logo no rodapé*/
+.logo-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo-footer strong {
+  color: #ff1a24;
+}
+
+/* =========================================
+   RESPONSIVIDADE — TABLETS (até 900px)
+   ========================================= */
+@media (max-width: 900px) {
+  /*header*/
+  .header {
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 18px 0;
+  }
+
+  .navegacao {
+    gap: 20px;
+  }
+
+  /*banner e estatísticas*/
+  .titulo {
+    font-size: 2.3rem;
+  }
+
+  .container-imagem-banner {
+    height: 300px;
+  }
+
+  .barra-estatisticas {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+
+  /*busca e grade de carros*/
+  .filtros-topo {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .grade-modelos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /*tela DetalhesModelo*/
+  .grade-detalhes {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .moldura-imagem-detalhe {
+    height: 300px;
+  }
+
+  /*seção de contato*/
+  .container-contato {
+    grid-template-columns: 1fr;
+    padding: 28px;
+    gap: 32px;
+  }
+}
+
+/* =========================================
+   RESPONSIVIDADE — CELULARES (até 600px)
+   ========================================= */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  /*header*/
+  .header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .logo {
+    gap: 14px;
+  }
+
+  .navegacao {
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .header-botao {
+    width: 100%;
+    text-align: center;
+  }
+
+  .botao-secundario {
+    display: inline-block;
+    width: 100%;
+  }
+
+  /*banner e estatísticas*/
+  .banner-site {
+    padding: 36px 0 24px 0;
+  }
+
+  .titulo {
+    font-size: 1.75rem;
+  }
+
+  .botoes-visita {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .botao-estoque,
+  .botao-contato {
+    width: 100%;
+    text-align: center;
+  }
+
+  .container-imagem-banner {
+    height: 210px;
+  }
+
+  .barra-estatisticas {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  /*busca e filtros*/
+  .secao-modelos {
+    padding: 50px 0 30px 0;
+  }
+
+  .titulo-secao {
+    font-size: 1.5rem;
+  }
+
+  .barra-filtros {
+    padding: 16px;
+  }
+
+  .filtros-categorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .botao-categoria {
+    padding: 8px 10px;
+    text-align: center;
+  }
+
+  /*grade de carros*/
+  .grade-modelos {
+    grid-template-columns: 1fr;
+  }
+
+  .especificacoes-cartao {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /*tela DetalhesModelo*/
+  .secao-detalhes {
+    padding: 24px 0 40px 0;
+  }
+
+  .moldura-imagem-detalhe {
+    height: 220px;
+  }
+
+  .cabecalho-detalhe,
+  .ficha-tecnica,
+  .painel-configurador {
+    padding: 18px;
+  }
+
+  .titulo-detalhe {
+    font-size: 1.5rem;
+  }
+
+  .grade-ficha-tecnica,
+  .lista-cores {
+    grid-template-columns: 1fr;
+  }
+
+  .topo-opcional {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .descricao-opcional {
+    padding-left: 0;
+  }
+
+  .linha-total {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /*seção de contato*/
+  .secao-contato {
+    padding: 40px 0 60px 0;
+  }
+
+  .container-contato {
+    padding: 20px;
+  }
+
+  .titulo-contato {
+    font-size: 1.45rem;
+  }
+}
+
+.area-ver-mais {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.botao-ver-mais {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ff1a24;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.botao-ver-mais:hover {
+  background-color: #ff1a24;
+  transform: translateY(-2px);
+}
